@@ -1,0 +1,69 @@
+:root {
+  font-family: 'IBM Plex Sans Variable', 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  color: #f1f2ec;
+  background: #11120f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+
+  --color-background: #11120f;
+  --color-surface: #191b17;
+  --color-surface-raised: #242720;
+  --color-foreground: #f1f2ec;
+  --color-muted: #a6aa9a;
+  --color-acid: #c8f169;
+  --color-orange: #ff744d;
+  --color-border: #363a30;
+  --font-display: 'Space Grotesk Variable', 'Avenir Next', Avenir, sans-serif;
+  --font-body: 'IBM Plex Sans Variable', 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+  --page-gutter: clamp(1.25rem, 6vw, 6rem);
+  --content-width: 90rem;
+  --ease-editorial: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-background);
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: var(--color-background);
+  background: var(--color-acid);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-acid);
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
